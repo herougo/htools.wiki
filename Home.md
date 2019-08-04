@@ -38,7 +38,7 @@ Welcome to the htools wiki!
 # Code Migration
 
 1. **in_progress/in_progress_runnable_unsorted.py**
-2. (in_progress better location)
+2. (**in_progress** better location)
 3. **experimental.py** OR **examples/examples_unsorted.py**
 4. proper place
 
